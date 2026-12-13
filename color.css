@@ -1,8 +1,8 @@
 :root {
     /*  Pass color (purple to match screenshot)  */
-    --first: #FF3435;
+    --first: #b366b3;
     /*  strip colors (green, brown, pink to match screenshot) */
-    --stripone: #5AFDB2;
-    --striptwo: #6A6B58;
-    --stripthree: #24F902;
+    --stripone: #a52964;
+    --striptwo: #cc0f10;
+    --stripthree: #c38c1d;
 }
